@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T06:40:04.671Z",
+  "generated_at": "2026-12-16T09:38:10.644Z",
   "issuer_count": 297,
-  "date_count": 1219,
+  "date_count": 1220,
   "date_min": "2022-01-04",
-  "date_max": "2026-12-14",
+  "date_max": "2026-12-15",
   "catalog_file": "catalog.json",
   "dates_file": "dates.arrow",
   "arrow_file": "free_float_vectors.arrow",
